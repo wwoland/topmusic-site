@@ -27,6 +27,8 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:5px}
 .offer-hero h1 em{color:var(--red);font-style:normal}
 .offer-lead{max-width:33rem;margin:0;color:#d9d4ce;font-size:clamp(.88rem,1.15vw,1.2rem);font-weight:480;line-height:1.7}
 .offer-hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.6rem}
+.offer-terms-link{display:inline-block;margin-top:1rem;padding-bottom:.25rem;border-bottom:1px solid rgba(240,237,230,.55);color:rgba(240,237,230,.78);font-size:.63rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;transition:color .2s,border-color .2s}
+.offer-terms-link:hover{border-color:var(--paper);color:var(--paper)}
 .button-primary,.button-outline{display:inline-flex;align-items:center;justify-content:space-between;gap:2rem;min-width:220px;min-height:62px;padding:1rem 1.25rem;font-size:.72rem;font-weight:750;line-height:1.4;text-transform:uppercase;transition:background .2s,transform .2s}
 .button-primary{background:var(--red);color:#fff}
 .button-primary:hover{background:#ff4141;transform:translateY(-3px)}
