@@ -1070,15 +1070,15 @@ a,button,.svc-row,.bc,.tr-row{cursor:pointer}
 .hero-intro a strong{padding:.9rem 1rem;font-size:clamp(.95rem,1.45vw,1.35rem);white-space:nowrap}
 .hero-intro a span{font-size:clamp(.6rem,.8vw,.82rem);line-height:1.55}
 .hero-intro{align-items:flex-end;padding:0;background:none;border:0}
-.hero-intro .hero-intro-start{display:inline-flex;align-items:center;gap:1.1rem;max-width:none;padding:1rem 1.25rem;border:0;border-bottom:2px solid var(--red);background:rgba(7,7,7,.76);font-size:clamp(1rem,1.45vw,1.4rem);font-weight:700;line-height:1.25;letter-spacing:0;text-transform:uppercase}
-.hero-intro .hero-intro-start span{color:var(--red);font-size:1.1rem;transition:transform .2s}
-.hero-intro .hero-intro-start:hover{background:rgba(45,12,16,.88)}
-.hero-intro .hero-intro-start:hover span{transform:translate(3px,-3px)}
 .hero-intro .hero-discount{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:.7rem;width:clamp(220px,21vw,270px);min-height:0;aspect-ratio:auto;max-width:none;padding:.75rem;border:1px solid rgba(230,50,50,.7);background:linear-gradient(145deg,rgba(60,10,16,.96),rgba(9,9,10,.96) 68%);box-shadow:0 20px 55px rgba(0,0,0,.4),inset 0 0 55px rgba(180,26,42,.13);text-align:left;transition:background .2s,border-color .2s,transform .2s}
 .hero-intro .hero-discount strong{display:block;width:100%;padding:.75rem;background:var(--red);color:#fff;font-size:clamp(1.2rem,1.7vw,1.55rem);line-height:1.18;letter-spacing:-.03em;text-transform:uppercase;white-space:normal}
 .hero-intro .hero-discount>span{font-size:.59rem;line-height:1.6;letter-spacing:.02em;text-transform:uppercase}
 .hero-intro .hero-discount>span span{color:#ff6868;font-size:.8rem}
 .hero-intro .hero-discount:hover{border-color:#ff6868;background:linear-gradient(145deg,rgba(83,15,23,.98),rgba(15,11,12,.98) 68%);transform:translateY(-3px)}
+.hero-intro .hero-discount--first{border-color:rgba(64,132,237,.78);background:linear-gradient(145deg,rgba(17,48,93,.96),rgba(8,12,22,.96) 68%);box-shadow:0 20px 55px rgba(0,0,0,.4),inset 0 0 55px rgba(43,105,205,.18)}
+.hero-intro .hero-discount--first strong{background:#2469ce}
+.hero-intro .hero-discount--first>span span{color:#77b2ff}
+.hero-intro .hero-discount--first:hover{border-color:#77b2ff;background:linear-gradient(145deg,rgba(23,66,125,.98),rgba(11,17,29,.98) 68%)}
 .hero-ticker{flex:none;align-self:stretch;width:100%;margin:0;transform:none;background:#111;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 @media(max-width:900px){
   .hero{height:auto;min-height:100svh}
@@ -1099,7 +1099,6 @@ a,button,.svc-row,.bc,.tr-row{cursor:pointer}
   .hero-main-links a:first-child{border-top:0}
   .hero-main-links .hero-link-arrow{font-size:.9rem}
   .hero-intro{align-items:flex-start;gap:1rem;padding:0}
-  .hero-intro .hero-intro-start{font-size:.86rem;padding:.75rem 1rem}
   .hero-intro .hero-discount{align-self:flex-end;width:min(100%,250px);min-height:0}
   .hero-intro .hero-discount strong{font-size:1.2rem}
 }
@@ -1165,22 +1164,8 @@ a,button,.svc-row,.bc,.tr-row{cursor:pointer}
   .h-words{width:100%;padding:0 1rem}
   .hero-main-links{width:100%}
   .hero-intro{width:100%;align-items:stretch;gap:.6rem;padding:0 1rem}
-  .hero-intro .hero-intro-start{display:flex;width:100%;max-width:none;justify-content:space-between}
   .hero-intro .hero-discount{align-self:stretch;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:.65rem;width:100%;max-width:none;padding:.55rem;min-height:0}
   .hero-intro .hero-discount strong{display:flex;align-items:center;min-height:72px;margin:0;padding:.7rem;font-size:clamp(.95rem,4.3vw,1.2rem)}
   .hero-intro .hero-discount>span{font-size:clamp(.45rem,2.1vw,.55rem);line-height:1.45}
 }
 @media(max-width:360px){.hero .advice-mini{top:10.6rem;right:1rem;font-size:.38rem}}
-
-/* A distinct first-order offer sits below the hero without changing the partnership offer. */
-.first-order-band{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,.72fr);align-items:end;gap:1.5rem 2rem;overflow:hidden;padding:clamp(2rem,4vw,4rem) 2.5rem;border-bottom:1px solid rgba(230,50,50,.28);background:radial-gradient(ellipse at 87% 45%,rgba(150,25,32,.24),transparent 42%),#101010}
-.first-order-band::before{content:'30';position:absolute;right:2%;top:50%;transform:translateY(-51%);color:rgba(255,255,255,.025);font:800 clamp(12rem,27vw,28rem)/1 'Unbounded',sans-serif;letter-spacing:-.12em;pointer-events:none}
-.first-order-band-copy,.first-order-band-button,.first-order-band-date{position:relative;z-index:1}
-.first-order-band-copy>span{display:block;margin-bottom:1.1rem;color:#f26767;font-size:.58rem;font-weight:650;letter-spacing:.15em}
-.first-order-band-copy p{max-width:20ch;font-size:clamp(1.7rem,2.55vw,3rem);font-weight:750;line-height:1.16;letter-spacing:-.05em;text-transform:uppercase}
-.first-order-band-button{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:84px;padding:1.3rem 1.5rem;background:var(--red);color:#fff;font-size:clamp(.78rem,1.05vw,1.05rem);font-weight:700;line-height:1.35;text-transform:uppercase;transition:background .2s,transform .2s}
-.first-order-band-button>span:last-child{flex:none;font-size:1.8rem;font-weight:400;line-height:1}
-.first-order-band-button:hover,.first-order-band-button:focus-visible{background:#ff4141;transform:translateY(-3px);outline:none}
-.first-order-band-date{grid-column:2;margin-top:-.6rem;color:rgba(240,237,230,.58);font-size:.6rem;letter-spacing:.08em;text-align:right}
-@media(max-width:800px){.first-order-band{grid-template-columns:1fr;padding:2.5rem 1.5rem}.first-order-band-copy p{max-width:none}.first-order-band-button{min-height:72px}.first-order-band-date{grid-column:1;margin:0;text-align:left}}
-@media(max-width:600px){.first-order-band{gap:1rem;padding:2.3rem 1rem}.first-order-band-copy>span{font-size:.5rem}.first-order-band-copy p{max-width:20ch;font-size:clamp(1.5rem,6.6vw,2.2rem)}.first-order-band-button{padding:1rem 1.1rem;font-size:.7rem}.first-order-band-button>span:last-child{font-size:1.45rem}}
