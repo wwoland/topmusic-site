@@ -1070,13 +1070,13 @@ a,button,.svc-row,.bc,.tr-row{cursor:pointer}
 .hero-intro a strong{padding:.9rem 1rem;font-size:clamp(.95rem,1.45vw,1.35rem);white-space:nowrap}
 .hero-intro a span{font-size:clamp(.6rem,.8vw,.82rem);line-height:1.55}
 .hero-intro{align-items:flex-end;padding:0;background:none;border:0}
-.hero-intro .hero-discount{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:.7rem;width:clamp(220px,21vw,270px);min-height:0;aspect-ratio:auto;max-width:none;padding:.75rem;border:1px solid rgba(230,50,50,.7);background:linear-gradient(145deg,rgba(60,10,16,.96),rgba(9,9,10,.96) 68%);box-shadow:0 20px 55px rgba(0,0,0,.4),inset 0 0 55px rgba(180,26,42,.13);text-align:left;transition:background .2s,border-color .2s,transform .2s}
-.hero-intro .hero-discount strong{display:block;width:100%;padding:.75rem;background:var(--red);color:#fff;font-size:clamp(1.2rem,1.7vw,1.55rem);line-height:1.18;letter-spacing:-.03em;text-transform:uppercase;white-space:normal}
-.hero-intro .hero-discount>span{font-size:.59rem;line-height:1.6;letter-spacing:.02em;text-transform:uppercase}
+.hero-intro .hero-discount{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:.7rem;width:clamp(280px,24vw,340px);min-height:180px;aspect-ratio:auto;max-width:none;padding:.75rem;border:1px solid rgba(230,50,50,.7);background:linear-gradient(145deg,rgba(60,10,16,.96),rgba(9,9,10,.96) 68%);box-shadow:0 20px 55px rgba(0,0,0,.4),inset 0 0 55px rgba(180,26,42,.13);text-align:left;transition:background .2s,border-color .2s,transform .2s}
+.hero-intro .hero-discount strong{display:block;width:100%;min-height:90px;padding:.75rem;background:var(--red);color:#fff;font-size:clamp(1.2rem,1.7vw,1.55rem);line-height:1.18;letter-spacing:-.03em;text-transform:uppercase;white-space:normal}
+.hero-intro .hero-discount>span{margin-top:auto;font-size:.59rem;line-height:1.6;letter-spacing:.02em;text-transform:uppercase}
 .hero-intro .hero-discount>span span{color:#ff6868;font-size:.8rem}
 .hero-intro .hero-discount:hover{border-color:#ff6868;background:linear-gradient(145deg,rgba(83,15,23,.98),rgba(15,11,12,.98) 68%);transform:translateY(-3px)}
 .hero-intro .hero-discount--first{border-color:rgba(64,132,237,.78);background:linear-gradient(145deg,rgba(17,48,93,.96),rgba(8,12,22,.96) 68%);box-shadow:0 20px 55px rgba(0,0,0,.4),inset 0 0 55px rgba(43,105,205,.18)}
-.hero-intro .hero-discount--first strong{background:#2469ce}
+.hero-intro .hero-discount--first strong{background:#2469ce;font-size:clamp(1.05rem,1.35vw,1.25rem);white-space:nowrap}
 .hero-intro .hero-discount--first>span span{color:#77b2ff}
 .hero-intro .hero-discount--first:hover{border-color:#77b2ff;background:linear-gradient(145deg,rgba(23,66,125,.98),rgba(11,17,29,.98) 68%)}
 .hero-ticker{flex:none;align-self:stretch;width:100%;margin:0;transform:none;background:#111;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -1099,8 +1099,9 @@ a,button,.svc-row,.bc,.tr-row{cursor:pointer}
   .hero-main-links a:first-child{border-top:0}
   .hero-main-links .hero-link-arrow{font-size:.9rem}
   .hero-intro{align-items:flex-start;gap:1rem;padding:0}
-  .hero-intro .hero-discount{align-self:flex-end;width:min(100%,250px);min-height:0}
+  .hero-intro .hero-discount{align-self:flex-end;width:min(100%,300px)}
   .hero-intro .hero-discount strong{font-size:1.2rem}
+  .hero-intro .hero-discount--first strong{font-size:1.05rem}
 }
 
 /* On the first screen the menu leads; section links appear in the sticky header. */
@@ -1164,8 +1165,9 @@ a,button,.svc-row,.bc,.tr-row{cursor:pointer}
   .h-words{width:100%;padding:0 1rem}
   .hero-main-links{width:100%}
   .hero-intro{width:100%;align-items:stretch;gap:.6rem;padding:0 1rem}
-  .hero-intro .hero-discount{align-self:stretch;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:.65rem;width:100%;max-width:none;padding:.55rem;min-height:0}
-  .hero-intro .hero-discount strong{display:flex;align-items:center;min-height:72px;margin:0;padding:.7rem;font-size:clamp(.95rem,4.3vw,1.2rem)}
-  .hero-intro .hero-discount>span{font-size:clamp(.45rem,2.1vw,.55rem);line-height:1.45}
+  .hero-intro .hero-discount{align-self:stretch;display:flex;flex-direction:column;gap:.4rem;width:100%;max-width:none;min-height:120px;padding:.55rem}
+  .hero-intro .hero-discount strong{display:block;min-height:62px;margin:0;padding:.65rem;font-size:clamp(.95rem,4.3vw,1.2rem)}
+  .hero-intro .hero-discount--first strong{font-size:clamp(.9rem,4vw,1.1rem)}
+  .hero-intro .hero-discount>span{font-size:clamp(.45rem,2.1vw,.55rem);line-height:1.3}
 }
 @media(max-width:360px){.hero .advice-mini{top:10.6rem;right:1rem;font-size:.38rem}}
