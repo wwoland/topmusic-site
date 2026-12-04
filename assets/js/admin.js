@@ -15,7 +15,8 @@
     { id: 'home', label: 'Главная', path: 'index.html' },
     { id: 'label', label: 'Лейбл', path: 'pages/label.html' },
     { id: 'production', label: 'Продакшн', path: 'pages/services.html' },
-    { id: 'studio', label: 'Студия', path: 'pages/studio.html' }
+    { id: 'studio', label: 'Студия', path: 'pages/studio.html' },
+    { id: 'first-order-discount', label: 'Акция · первый заказ', path: 'pages/first-order-discount.html' }
   ];
   const SITE_SECTIONS = [
     { id: 'contact', label: 'Главная → Связаться', path: 'index.html', hash: '#contact' },
