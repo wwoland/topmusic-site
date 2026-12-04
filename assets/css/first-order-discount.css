@@ -23,7 +23,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:5px}
 .offer-hero::before{content:'';z-index:0;background:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.82) 37%,rgba(0,0,0,.18) 100%),linear-gradient(0deg,#0b0b0b,transparent 30%),radial-gradient(circle at 20% 85%,rgba(229,40,43,.27),transparent 40%);pointer-events:none}
 .offer-hero-content,.offer-hero-foot{position:relative;z-index:1}
 .eyebrow{margin:0;color:#ff5b5b;font-size:clamp(.55rem,.68vw,.72rem);font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
-.offer-hero h1{max-width:16ch;margin:1.6rem 0 1.4rem;font-size:clamp(2.8rem,6.4vw,7.5rem);font-weight:800;line-height:1;letter-spacing:-.075em;text-transform:uppercase}
+.offer-hero h1{max-width:16ch;margin:1.6rem 0 1.4rem;font-size:clamp(2.6rem,4.8vw,5rem);font-weight:800;line-height:1.04;letter-spacing:-.075em;text-transform:uppercase}
 .offer-hero h1 em{color:var(--red);font-style:normal}
 .offer-lead{max-width:33rem;margin:0;color:#d9d4ce;font-size:clamp(.88rem,1.15vw,1.2rem);font-weight:480;line-height:1.7}
 .offer-hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.6rem}
