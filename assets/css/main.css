@@ -1177,10 +1177,10 @@ a,button,.svc-row,.bc,.tr-row{cursor:pointer}
 .first-order-band::before{content:'30';position:absolute;right:2%;top:50%;transform:translateY(-51%);color:rgba(255,255,255,.025);font:800 clamp(12rem,27vw,28rem)/1 'Unbounded',sans-serif;letter-spacing:-.12em;pointer-events:none}
 .first-order-band-copy,.first-order-band-button,.first-order-band-date{position:relative;z-index:1}
 .first-order-band-copy>span{display:block;margin-bottom:1.1rem;color:#f26767;font-size:.58rem;font-weight:650;letter-spacing:.15em}
-.first-order-band-copy p{max-width:16ch;font-size:clamp(1.7rem,3.8vw,4.2rem);font-weight:750;line-height:1.12;letter-spacing:-.055em;text-transform:uppercase}
+.first-order-band-copy p{max-width:20ch;font-size:clamp(1.7rem,2.55vw,3rem);font-weight:750;line-height:1.16;letter-spacing:-.05em;text-transform:uppercase}
 .first-order-band-button{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:84px;padding:1.3rem 1.5rem;background:var(--red);color:#fff;font-size:clamp(.78rem,1.05vw,1.05rem);font-weight:700;line-height:1.35;text-transform:uppercase;transition:background .2s,transform .2s}
 .first-order-band-button>span:last-child{flex:none;font-size:1.8rem;font-weight:400;line-height:1}
 .first-order-band-button:hover,.first-order-band-button:focus-visible{background:#ff4141;transform:translateY(-3px);outline:none}
 .first-order-band-date{grid-column:2;margin-top:-.6rem;color:rgba(240,237,230,.58);font-size:.6rem;letter-spacing:.08em;text-align:right}
 @media(max-width:800px){.first-order-band{grid-template-columns:1fr;padding:2.5rem 1.5rem}.first-order-band-copy p{max-width:none}.first-order-band-button{min-height:72px}.first-order-band-date{grid-column:1;margin:0;text-align:left}}
-@media(max-width:600px){.first-order-band{gap:1rem;padding:2.3rem 1rem}.first-order-band-copy>span{font-size:.5rem}.first-order-band-copy p{max-width:18ch;font-size:clamp(1.7rem,8vw,2.7rem)}.first-order-band-button{padding:1rem 1.1rem;font-size:.7rem}.first-order-band-button>span:last-child{font-size:1.45rem}}
+@media(max-width:600px){.first-order-band{gap:1rem;padding:2.3rem 1rem}.first-order-band-copy>span{font-size:.5rem}.first-order-band-copy p{max-width:20ch;font-size:clamp(1.5rem,6.6vw,2.2rem)}.first-order-band-button{padding:1rem 1.1rem;font-size:.7rem}.first-order-band-button>span:last-child{font-size:1.45rem}}
