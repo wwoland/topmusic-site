@@ -19,7 +19,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:5px}
 .offer-contact:hover{background:var(--red);color:var(--paper)}
 .offer-hero{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:calc(100svh - 84px);padding:clamp(3.5rem,8vw,8rem) clamp(1.25rem,5vw,6rem) 2rem;isolation:isolate;overflow:hidden;background:#0b0b0b}
 .offer-hero-image,.offer-hero::before{position:absolute;inset:0;z-index:-1}
-.offer-hero-image{background:url('../media/images/studio/interior-01.jpg') center 53%/cover no-repeat;filter:grayscale(.45) brightness(.46) contrast(1.1);transform:scale(1.025)}
+.offer-hero-image{background:url('../media/images/studio/interior-03.jpg') center 45%/cover no-repeat;filter:grayscale(.45) brightness(.46) contrast(1.1);transform:scale(1.025)}
 .offer-hero::before{content:'';z-index:0;background:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.82) 37%,rgba(0,0,0,.18) 100%),linear-gradient(0deg,#0b0b0b,transparent 30%),radial-gradient(circle at 20% 85%,rgba(229,40,43,.27),transparent 40%);pointer-events:none}
 .offer-hero-content,.offer-hero-foot{position:relative;z-index:1}
 .eyebrow{margin:0;color:#ff5b5b;font-size:clamp(.55rem,.68vw,.72rem);font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
@@ -37,12 +37,12 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:5px}
 .offer-hero-foot time{white-space:nowrap}
 .offer-terms{padding:clamp(4rem,8vw,9rem) clamp(1.25rem,5vw,6rem);scroll-margin-top:1rem}
 .terms-heading{display:grid;grid-template-columns:1.35fr .65fr;align-items:end;gap:2rem;margin-bottom:clamp(2rem,4vw,4rem)}
-.terms-heading .eyebrow{grid-column:1/-1}
 .terms-heading h2{margin:0;font-size:clamp(2.2rem,4.7vw,5.5rem);font-weight:800;line-height:1.04;letter-spacing:-.065em;text-transform:uppercase}
 .terms-heading h2 span{color:var(--red)}
 .terms-heading>p:last-child{max-width:27rem;margin:0 0 .45rem;color:rgba(240,237,230,.65);font-size:clamp(.78rem,1vw,1rem);line-height:1.7}
 .terms-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:0;padding:1px;background:var(--line);list-style:none}
 .term-card{position:relative;display:flex;flex-direction:column;min-height:310px;padding:clamp(1.3rem,2.4vw,2.5rem);background:#111;transition:background .2s}
+.term-card:last-child{grid-column:span 2}
 .term-card:hover{background:#191919}
 .term-number{color:#f05656;font-size:.63rem;font-weight:750;letter-spacing:.13em}
 .term-card h3{margin:auto 0 1rem;font-size:clamp(1.15rem,1.65vw,1.85rem);font-weight:750;line-height:1.23;letter-spacing:-.045em}
@@ -61,6 +61,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:5px}
 .finale-actions a span{color:var(--red);font-size:1.4rem}
 .offer-footer{display:flex;justify-content:space-between;gap:1rem;padding:1.5rem clamp(1.25rem,5vw,6rem);color:rgba(240,237,230,.47);font-size:.6rem;font-weight:700;letter-spacing:.06em}
 .offer-footer a:hover{color:var(--paper)}
-@media(max-width:850px){.offer-hero{min-height:calc(100svh - 76px)}.offer-hero::before{background:linear-gradient(90deg,rgba(0,0,0,.93),rgba(0,0,0,.38)),linear-gradient(0deg,#0b0b0b,transparent 35%)}.terms-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.terms-heading{grid-template-columns:1fr}.terms-heading .eyebrow{grid-column:1}.terms-heading>p:last-child{margin:0}.offer-finale{grid-template-columns:1fr}}
-@media(max-width:600px){.offer-nav{min-height:72px;padding:.8rem 1rem}.offer-brand img{width:36px;height:36px}.offer-brand span{font-size:.54rem}.offer-back{display:none}.offer-contact{min-height:38px;padding:.55rem .65rem;font-size:.53rem}.offer-hero{min-height:calc(100svh - 72px);padding:5rem 1rem 1.2rem}.offer-hero-image{background-position:63% center}.offer-hero::before{background:linear-gradient(90deg,rgba(0,0,0,.86),rgba(0,0,0,.56)),linear-gradient(0deg,#0b0b0b,transparent 43%),radial-gradient(circle at 20% 80%,rgba(229,40,43,.28),transparent 55%)}.offer-hero h1{max-width:13ch;margin:1.4rem 0 1.2rem;font-size:clamp(2.2rem,9.5vw,3.8rem)}.offer-lead{font-size:.82rem}.offer-hero-actions{margin-top:2rem}.button-primary,.button-outline{width:100%;min-height:56px;font-size:.66rem}.offer-hero-foot{align-items:start;font-size:.5rem}.offer-hero-foot p{max-width:17ch}.offer-terms{padding:4rem 1rem}.terms-heading{gap:1rem}.terms-heading h2{font-size:clamp(2rem,8.5vw,3.4rem)}.terms-grid{grid-template-columns:1fr}.term-card{min-height:235px;padding:1.4rem}.term-card h3{margin-top:2rem}.offer-finale{gap:2rem;padding:4rem 1rem}.offer-finale h2{font-size:clamp(2.2rem,9vw,3.5rem)}.offer-footer{padding:1.25rem 1rem;font-size:.5rem}}
+@media(max-width:850px){.offer-hero{min-height:calc(100svh - 76px)}.offer-hero::before{background:linear-gradient(90deg,rgba(0,0,0,.93),rgba(0,0,0,.38)),linear-gradient(0deg,#0b0b0b,transparent 35%)}.terms-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.terms-heading{grid-template-columns:1fr}.terms-heading>p:last-child{margin:0}.offer-finale{grid-template-columns:1fr}}
+@media(max-width:600px){.offer-nav{min-height:72px;padding:.8rem 1rem}.offer-brand img{width:36px;height:36px}.offer-brand span{font-size:.54rem}.offer-back{display:none}.offer-contact{min-height:38px;padding:.55rem .65rem;font-size:.53rem}.offer-hero{min-height:calc(100svh - 72px);padding:5rem 1rem 1.2rem}.offer-hero-image{background-position:45% center}.offer-hero::before{background:linear-gradient(90deg,rgba(0,0,0,.86),rgba(0,0,0,.56)),linear-gradient(0deg,#0b0b0b,transparent 43%),radial-gradient(circle at 20% 80%,rgba(229,40,43,.28),transparent 55%)}.offer-hero h1{max-width:13ch;margin:1.4rem 0 1.2rem;font-size:clamp(2.2rem,9.5vw,3.8rem)}.offer-lead{font-size:.82rem}.offer-hero-actions{margin-top:2rem}.button-primary,.button-outline{width:100%;min-height:56px;font-size:.66rem}.offer-hero-foot{align-items:start;font-size:.5rem}.offer-hero-foot p{max-width:17ch}.offer-terms{padding:4rem 1rem}.terms-heading{gap:1rem}.terms-heading h2{font-size:clamp(2rem,8.5vw,3.4rem)}.terms-grid{grid-template-columns:1fr}.term-card{min-height:235px;padding:1.4rem}.term-card h3{margin-top:2rem}.offer-finale{gap:2rem;padding:4rem 1rem}.offer-finale h2{font-size:clamp(2.2rem,9vw,3.5rem)}.offer-footer{padding:1.25rem 1rem;font-size:.5rem}}
+@media(max-width:600px){.term-card:last-child{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
