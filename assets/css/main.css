@@ -196,8 +196,8 @@ nav.stuck{background:rgba(17,17,17,.93);backdrop-filter:blur(20px);padding:1.1re
 .n-cta{border:1px solid var(--red)!important;color:var(--red)!important;padding:.45rem 1.55rem!important;transition:all .2s!important}
 .n-cta:hover{background:var(--red)!important;color:var(--w)!important;animation:btnShake .42s steps(2,end) both}
 .n-right{display:flex;align-items:center;gap:.75rem;flex-shrink:0;margin-left:.75rem}
-.n-sale{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 .9rem;border:1px solid #347deb;background:#2469ce;color:#fff;font:700 .5rem/1 'Unbounded',sans-serif;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap;transition:background .2s,border-color .2s}
-.n-sale:hover,.n-sale:focus-visible{border-color:#77b2ff;background:#347deb;outline:none}
+.n-sale{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 .9rem;border:1px solid #ff5555;background:#e63232;color:#fff;font:700 .5rem/1 'Unbounded',sans-serif;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap;transition:background .2s,border-color .2s}
+.n-sale:hover,.n-sale:focus-visible{border-color:#ff8a8a;background:#ff4141;outline:none}
 .n-sale-short{display:none}
 .sound-btn{
   position:fixed;
